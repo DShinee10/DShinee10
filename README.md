@@ -11,7 +11,3 @@
   <img src="https://gitcard-studio.creativecode.com.co/api/stats?username=DShinee10&theme=midnight&locale=en" width="49%" alt="GitHub Stats" />
   <img src="https://gitcard-studio.creativecode.com.co/api/streak?username=DShinee10&theme=midnight&locale=en" width="49%" alt="Contribution Streak" />
 </p>
-
-<p align="center">
-  <img src="https://gitcard-studio.creativecode.com.co/api/heatmap?username=DShinee10&theme=midnight&locale=en" width="100%" alt="Commit Activity Heatmap" />
-</p>
