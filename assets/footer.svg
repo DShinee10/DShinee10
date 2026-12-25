@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 58" width="1280" height="58" role="img" aria-label="DShinee10 Profile Status Bar">
+  <style>
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dot { animation: statusPulse 2.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .dot { animation: none; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="1278.5" height="56.5" rx="14" fill="#0A101C" stroke="#1D2C46" stroke-width="1.5"/>
+
+  <!-- Left live indicator -->
+  <circle class="dot" cx="34" cy="29" r="5" fill="#38BDF8"/>
+  <text x="50" y="33.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8DA3C4">STATUS: BUILDING &amp; LEARNING</text>
+
+  <!-- Center 5-level winter contribution palette motif -->
+  <rect x="596" y="23" width="12" height="12" rx="3" fill="#131E31"/>
+  <rect x="614" y="23" width="12" height="12" rx="3" fill="#133166"/>
+  <rect x="632" y="23" width="12" height="12" rx="3" fill="#184FA8"/>
+  <rect x="650" y="23" width="12" height="12" rx="3" fill="#2B74F5"/>
+  <rect x="668" y="23" width="12" height="12" rx="3" fill="#75B2FF"/>
+
+  <!-- Right signature -->
+  <text x="1248" y="33.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#75B2FF">DShinee10 · Cybersecurity · Viet Nam</text>
+</svg>
