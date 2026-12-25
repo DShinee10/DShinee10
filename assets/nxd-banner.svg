@@ -1,83 +1,121 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 326" width="600" height="326" role="img" aria-label="NXD - DShinee10 Cybersecurity">
+  <style>
+    @keyframes sweep {
+      0%, 12% { transform: translateX(-260px); opacity: 0; }
+      22% { opacity: 0.7; }
+      58% { opacity: 0.7; }
+      68%, 100% { transform: translateX(680px); opacity: 0; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.62; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .sweep-bar { animation: sweep 10s ease-in-out infinite; }
+    .p1 { animation: twinkle 4.2s ease-in-out infinite; }
+    .p2 { animation: twinkle 5.4s ease-in-out 1.4s infinite; }
+    .p3 { animation: twinkle 6.0s ease-in-out 2.8s infinite; }
+    .hd1 { animation: pulseDot 3.6s ease-in-out infinite; }
+    .hd2 { animation: pulseDot 3.6s ease-in-out 0.4s infinite; }
+    .hd3 { animation: pulseDot 3.6s ease-in-out 0.8s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep-bar, .p1, .p2, .p3, .hd1, .hd2, .hd3 { animation: none; }
+    }
+  </style>
+
   <defs>
     <pattern id="dotgrid" x="25" y="52" width="22" height="22" patternUnits="userSpaceOnUse">
-      <rect x="2" y="2" width="18" height="18" rx="4" fill="#161f33"/>
+      <rect x="2" y="2" width="18" height="18" rx="4" fill="#131E31"/>
     </pattern>
+    <linearGradient id="iceSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#DBEAFE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#DBEAFE" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="gridClip">
+      <rect x="25" y="52" width="550" height="198" rx="6"/>
+    </clipPath>
   </defs>
 
   <!-- Card background -->
-  <rect x="1" y="1" width="598" height="324" rx="16" fill="#0d1117" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="598.5" height="324.5" rx="16" fill="#0A101C" stroke="#1D2C46" stroke-width="1.5"/>
 
   <!-- Top header -->
-  <rect x="27" y="23" width="8" height="8" rx="2" fill="#3b82f6"/>
-  <rect x="39" y="23" width="8" height="8" rx="2" fill="#60a5fa"/>
-  <rect x="51" y="23" width="8" height="8" rx="2" fill="#93c5fd"/>
-  <text x="68" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">profile / DShinee10</text>
+  <rect class="hd1" x="27" y="23" width="8" height="8" rx="2" fill="#2B74F5"/>
+  <rect class="hd2" x="39" y="23" width="8" height="8" rx="2" fill="#60A5FA"/>
+  <rect class="hd3" x="51" y="23" width="8" height="8" rx="2" fill="#93C5FD"/>
+  <text x="68" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8DA3C4">profile / DShinee10</text>
 
   <!-- Dot-matrix background (25x9) -->
   <rect x="25" y="52" width="550" height="198" fill="url(#dotgrid)"/>
 
-  <!-- N X D lit pixels -->
-  <g>
-    <rect x="93" y="76" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="181" y="76" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="247" y="76" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="335" y="76" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="401" y="76" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="423" y="76" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="445" y="76" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="467" y="76" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="93" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="115" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="181" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="247" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="335" y="98" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="401" y="98" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="489" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="93" y="120" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="137" y="120" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="181" y="120" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="269" y="120" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="313" y="120" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="401" y="120" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="489" y="120" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="93" y="142" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="159" y="142" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="181" y="142" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="291" y="142" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="401" y="142" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="489" y="142" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="93" y="164" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="181" y="164" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="269" y="164" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="313" y="164" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="401" y="164" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="489" y="164" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="93" y="186" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="181" y="186" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="247" y="186" width="18" height="18" rx="4" fill="#7dd3fc"/>
-    <rect x="335" y="186" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="401" y="186" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="489" y="186" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="93" y="208" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="181" y="208" width="18" height="18" rx="4" fill="#60a5fa"/>
-    <rect x="247" y="208" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="335" y="208" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="401" y="208" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="423" y="208" width="18" height="18" rx="4" fill="#3b82f6"/>
-    <rect x="445" y="208" width="18" height="18" rx="4" fill="#93c5fd"/>
-    <rect x="467" y="208" width="18" height="18" rx="4" fill="#60a5fa"/>
+  <!-- N X D lit pixels + diagonal icy light sweep -->
+  <g clip-path="url(#gridClip)">
+    <rect class="p3" x="93" y="76" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p2" x="181" y="76" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p3" x="247" y="76" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p3" x="335" y="76" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p1" x="401" y="76" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p1" x="423" y="76" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p1" x="445" y="76" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p2" x="467" y="76" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p3" x="93" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p2" x="115" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p1" x="181" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p2" x="247" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p3" x="335" y="98" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p2" x="401" y="98" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p2" x="489" y="98" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p1" x="93" y="120" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p2" x="137" y="120" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p1" x="181" y="120" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p3" x="269" y="120" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p1" x="313" y="120" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p2" x="401" y="120" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p3" x="489" y="120" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p2" x="93" y="142" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p1" x="159" y="142" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p1" x="181" y="142" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p1" x="291" y="142" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p2" x="401" y="142" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p2" x="489" y="142" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p2" x="93" y="164" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p1" x="181" y="164" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p3" x="269" y="164" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p1" x="313" y="164" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p1" x="401" y="164" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p1" x="489" y="164" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p2" x="93" y="186" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p2" x="181" y="186" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p1" x="247" y="186" width="18" height="18" rx="4" fill="#7dd3fc"/>
+    <rect class="p3" x="335" y="186" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p1" x="401" y="186" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p2" x="489" y="186" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p2" x="93" y="208" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p2" x="181" y="208" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <rect class="p3" x="247" y="208" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p3" x="335" y="208" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p2" x="401" y="208" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p3" x="423" y="208" width="18" height="18" rx="4" fill="#3b82f6"/>
+    <rect class="p3" x="445" y="208" width="18" height="18" rx="4" fill="#93c5fd"/>
+    <rect class="p2" x="467" y="208" width="18" height="18" rx="4" fill="#60a5fa"/>
+    <g class="sweep-bar">
+      <rect x="0" y="10" width="120" height="280" fill="url(#iceSweep)" transform="skewX(-14)"/>
+    </g>
   </g>
 
   <!-- Bottom info -->
-  <text x="27" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#e6edf3">Cybersecurity</text>
-  <g transform="translate(27, 294)" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <text x="27" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#F2F6FC">Cybersecurity</text>
+  <g transform="translate(27, 294)" fill="none" stroke="#8DA3C4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M6 12s-4.5-3.4-4.5-6.7A4.5 4.5 0 0 1 6 1a4.5 4.5 0 0 1 4.5 4.3C10.5 8.6 6 12 6 12z"/>
     <circle cx="6" cy="5.2" r="1.4"/>
   </g>
-  <text x="45" y="305" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">Viet Nam</text>
+  <text x="45" y="305" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8DA3C4">Viet Nam</text>
 
   <!-- Username pill badge -->
-  <rect x="467" y="274" width="106" height="30" rx="8" fill="#111d36" stroke="#1e3a5f" stroke-width="1.2"/>
-  <text x="520" y="294" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#60a5fa">@DShinee10</text>
+  <rect x="467" y="274" width="106" height="30" rx="8" fill="#122444" stroke="#214075" stroke-width="1.2"/>
+  <text x="520" y="294" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#75B2FF">@DShinee10</text>
 </svg>
